@@ -535,8 +535,8 @@ body.kg-home:not(.kg-scrolled) .kg-brand-name, body.kg-home:not(.kg-scrolled) .k
 .kg-press-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.2rem; margin: 1.2rem 0 1.4rem; }
 .kg-press-card { display: flex; flex-direction: column; background: var(--kg-white); border: 1px solid var(--kg-line); border-radius: var(--kg-radius); overflow: hidden; color: inherit; text-decoration: none; transition: transform .15s ease, box-shadow .15s ease; }
 .kg-press-card:hover, .kg-press-card:focus-visible { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(58, 12, 20, .12); }
-.kg-press-img { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: #f4efe6; border-bottom: 1px solid var(--kg-line); }
-.kg-press-img img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+.kg-press-img { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: #fff; padding: 6px; border-bottom: 1px solid var(--kg-line); }
+.kg-press-img img { width: 100%; height: 100%; object-fit: contain; object-position: center; display: block; }
 .kg-press-body { display: block; padding: 14px 16px 16px; }
 .kg-press-src { margin: 0 0 .35em; font-size: .78rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--kg-saffron); }
 .kg-press-head { margin: 0 0 .35em; font-weight: 700; color: var(--kg-maroon); line-height: 1.4; }
