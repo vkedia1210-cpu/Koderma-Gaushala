@@ -499,3 +499,8 @@ body.kg-home:not(.kg-scrolled) .kg-brand-name, body.kg-home:not(.kg-scrolled) .k
 .kg-req { color: var(--kg-maroon); }
 .kg-alert-ok { background: #fbe9d0; color: var(--kg-maroon-dark); border: 1px solid var(--kg-saffron-soft); }
 .kg-alert-err { background: #f8eaec; color: var(--kg-maroon-dark); border: 1px solid #e3bcc2; }
+
+/* Seva pages: benefits list with saffron ticks */
+.kg-benefits { list-style: none; padding-left: 0; }
+.kg-benefits li { position: relative; padding-left: 1.8em; margin: 0 0 .55em; }
+.kg-benefits li::before { content: "\2713"; position: absolute; left: 0; top: 0; font-weight: 700; color: var(--kg-saffron); }
