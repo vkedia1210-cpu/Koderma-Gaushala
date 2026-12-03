@@ -517,7 +517,7 @@ body.kg-home:not(.kg-scrolled) .kg-brand-name, body.kg-home:not(.kg-scrolled) .k
 @media (max-width: 600px) { .kg-sig-list > div { grid-template-columns: 1fr; } }
 
 /* Home: herd at a glance */
-.kg-herd-total { font-size: 1.25rem; margin: .4em 0 1em; }
+.kg-herd-total { font-size: 1.25rem; margin-top: .4em; margin-bottom: 1em; }
 .kg-herd-total strong { font-size: 2rem; color: var(--kg-maroon); margin-left: .3em; }
 .kg-herd-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.4rem; margin-bottom: 1.4rem; }
 .kg-herd-grid .kg-table { margin: 0; }
