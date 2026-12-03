@@ -543,7 +543,11 @@ body.kg-home:not(.kg-scrolled) .kg-brand-name, body.kg-home:not(.kg-scrolled) .k
 .kg-press-sub { margin: 0; font-size: .9rem; color: #5e5148; }
 
 /* Home: photos and videos */
-.kg-photo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.1rem; margin: 1.2rem 0 .4rem; }
+.kg-photo-grid { display: flex; gap: 1.1rem; margin: 1.2rem 0 .4rem; padding-bottom: 12px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-color: var(--kg-saffron) #f1e4cf; }
+.kg-photo-grid::-webkit-scrollbar { height: 8px; }
+.kg-photo-grid::-webkit-scrollbar-thumb { background: var(--kg-saffron); border-radius: 8px; }
+.kg-photo-grid::-webkit-scrollbar-track { background: #f1e4cf; border-radius: 8px; }
+.kg-photo-grid .kg-photo { flex: 0 0 clamp(260px, 30vw, 380px); scroll-snap-align: start; }
 .kg-photo, .kg-video { margin: 0; background: var(--kg-white); border: 1px solid var(--kg-line); border-radius: var(--kg-radius); overflow: hidden; }
 .kg-photo a { display: block; aspect-ratio: 4 / 3; overflow: hidden; }
 .kg-photo img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s ease; }
