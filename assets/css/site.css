@@ -504,3 +504,7 @@ body.kg-home:not(.kg-scrolled) .kg-brand-name, body.kg-home:not(.kg-scrolled) .k
 .kg-benefits { list-style: none; padding-left: 0; }
 .kg-benefits li { position: relative; padding-left: 1.8em; margin: 0 0 .55em; }
 .kg-benefits li::before { content: "\2713"; position: absolute; left: 0; top: 0; font-weight: 700; color: var(--kg-saffron); }
+
+/* Seva pages: significance in Hindu tradition */
+.kg-significance { background: #fbf3e4; border-left: 4px solid var(--kg-saffron); border-radius: 0 12px 12px 0; padding: 1.1em 1.4em .4em; margin: 1.6em 0; max-width: 62rem; }
+.kg-significance h3 { margin-top: 0; }
