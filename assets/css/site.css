@@ -556,3 +556,7 @@ body.kg-home:not(.kg-scrolled) .kg-brand-name, body.kg-home:not(.kg-scrolled) .k
 .kg-video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.2rem; margin: 1.2rem 0 .4rem; }
 .kg-video video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #1a0a0d; object-fit: cover; }
 .kg-video-len { display: inline-block; margin-left: .35em; padding: 0 .45em; border-radius: 4px; background: var(--kg-saffron); color: #2b1600; font-size: .75rem; font-weight: 700; vertical-align: middle; }
+
+/* Home seva cards: belief summary */
+.kg-belief { margin: .2em 0 1em; padding: .55em .8em; background: #fbf3e4; border-left: 3px solid var(--kg-saffron); border-radius: 0 8px 8px 0; font-size: .9rem; line-height: 1.45; }
+.kg-belief-label { display: block; font-size: .72rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--kg-maroon); margin-bottom: .15em; }
