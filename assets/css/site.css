@@ -508,3 +508,10 @@ body.kg-home:not(.kg-scrolled) .kg-brand-name, body.kg-home:not(.kg-scrolled) .k
 /* Seva pages: significance in Hindu tradition */
 .kg-significance { background: #fbf3e4; border-left: 4px solid var(--kg-saffron); border-radius: 0 12px 12px 0; padding: 1.1em 1.4em .4em; margin-top: 1.6em; margin-bottom: 1.6em; }
 .kg-significance h3 { margin-top: 0; }
+.kg-significance .kg-note { margin: -.3em 0 .8em; font-size: .92em; color: #6b5a4e; }
+.kg-sig-list { margin: 0 0 .8em; }
+.kg-sig-list > div { display: grid; grid-template-columns: 11rem 1fr; gap: .2em 1em; padding: .55em 0; border-top: 1px solid #ecdcc0; }
+.kg-sig-list > div:first-child { border-top: 0; }
+.kg-sig-list dt { font-weight: 700; color: var(--kg-maroon); }
+.kg-sig-list dd { margin: 0; }
+@media (max-width: 600px) { .kg-sig-list > div { grid-template-columns: 1fr; } }
