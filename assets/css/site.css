@@ -525,9 +525,8 @@ body.kg-home:not(.kg-scrolled) .kg-brand-name, body.kg-home:not(.kg-scrolled) .k
 .kg-herd-grid .kg-total td { background: #fbf3e4; }
 
 /* How to give: UPI QR */
-.kg-give-qr { display: flex; gap: 18px; align-items: center; padding: 14px; margin: 0 0 1em; border: 1px dashed var(--kg-saffron); border-radius: 12px; background: #fffaf2; }
-.kg-give-qr img { width: 150px; height: 150px; flex: none; border-radius: 6px; background: #fff; image-rendering: pixelated; }
+.kg-give-qr { text-align: center; padding: 16px; margin: 0 0 1em; border: 1px dashed var(--kg-saffron); border-radius: 12px; background: #fffaf2; }
+.kg-give-qr img { display: block; width: 210px; height: 210px; margin: 0 auto 10px; border-radius: 6px; background: #fff; }
 .kg-give-qr-title { font-weight: 700; color: var(--kg-maroon); margin: 0 0 .3em; }
 .kg-give-qr .kg-note { margin: 0 0 .5em; font-size: .9em; }
 .kg-give-upi { margin: 0; font-size: .9em; word-break: break-all; }
-@media (max-width: 520px) { .kg-give-qr { flex-direction: column; text-align: center; } .kg-give-qr img { width: 200px; height: 200px; } }
