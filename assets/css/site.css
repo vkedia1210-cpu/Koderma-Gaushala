@@ -541,3 +541,14 @@ body.kg-home:not(.kg-scrolled) .kg-brand-name, body.kg-home:not(.kg-scrolled) .k
 .kg-press-src { margin: 0 0 .35em; font-size: .78rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--kg-saffron); }
 .kg-press-head { margin: 0 0 .35em; font-weight: 700; color: var(--kg-maroon); line-height: 1.4; }
 .kg-press-sub { margin: 0; font-size: .9rem; color: #5e5148; }
+
+/* Home: photos and videos */
+.kg-photo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.1rem; margin: 1.2rem 0 .4rem; }
+.kg-photo, .kg-video { margin: 0; background: var(--kg-white); border: 1px solid var(--kg-line); border-radius: var(--kg-radius); overflow: hidden; }
+.kg-photo a { display: block; aspect-ratio: 4 / 3; overflow: hidden; }
+.kg-photo img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s ease; }
+.kg-photo a:hover img, .kg-photo a:focus-visible img { transform: scale(1.04); }
+.kg-photo figcaption, .kg-video figcaption { padding: 10px 14px 12px; font-size: .92rem; color: var(--kg-maroon); font-weight: 600; line-height: 1.4; }
+.kg-video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.2rem; margin: 1.2rem 0 .4rem; }
+.kg-video video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #1a0a0d; object-fit: cover; }
+.kg-video-len { display: inline-block; margin-left: .35em; padding: 0 .45em; border-radius: 4px; background: var(--kg-saffron); color: #2b1600; font-size: .75rem; font-weight: 700; vertical-align: middle; }
