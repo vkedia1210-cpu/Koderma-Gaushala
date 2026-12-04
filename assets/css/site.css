@@ -592,3 +592,7 @@ body.kg-home:not(.kg-scrolled) .kg-brand-name, body.kg-home:not(.kg-scrolled) .k
 .kg-content > .kg-vb-press { width: min(760px, 100% - 2 * var(--kg-gutter)); margin-left: auto; margin-right: auto; }
 /* Land and campus: photo grid */
 .kg-campus-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 1.1rem; margin-top: 1rem; margin-bottom: 2rem; }
+/* Home: Join WhatsApp group button in the top bar */
+.kg-topbar a.kg-join-wa { background: var(--kg-saffron); color: #2b1600; font-weight: 700; padding: 4px 12px; border-radius: 999px; min-height: 32px; text-decoration: none; }
+.kg-topbar a.kg-join-wa:hover { background: #fff; color: var(--kg-maroon-dark); text-decoration: none; }
+@media (max-width: 600px) { .kg-topbar-links { gap: 10px; } .kg-topbar-links > a[href^="tel:"] span, .kg-topbar-links > a[href="https://wa.me/917991184633"] span { display: none; } .kg-topbar a.kg-join-wa { padding: 4px 10px; font-size: .85rem; } }
