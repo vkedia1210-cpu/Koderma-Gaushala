@@ -596,3 +596,4 @@ body.kg-home:not(.kg-scrolled) .kg-brand-name, body.kg-home:not(.kg-scrolled) .k
 .kg-topbar a.kg-join-wa { background: var(--kg-saffron); color: #2b1600; font-weight: 700; padding: 4px 12px; border-radius: 999px; min-height: 32px; text-decoration: none; }
 .kg-topbar a.kg-join-wa:hover { background: #fff; color: var(--kg-maroon-dark); text-decoration: none; }
 @media (max-width: 600px) { .kg-topbar-links { gap: 10px; } .kg-topbar-links > a[href^="tel:"] span, .kg-topbar-links > a[href="https://wa.me/917991184633"] span { display: none; } .kg-topbar a.kg-join-wa { padding: 4px 10px; font-size: .85rem; } }
+.kg-care-media .kg-video video { aspect-ratio: 4 / 3; }
