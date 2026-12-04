@@ -591,4 +591,4 @@ body.kg-home:not(.kg-scrolled) .kg-brand-name, body.kg-home:not(.kg-scrolled) .k
 .kg-vb-press figcaption { padding: 10px 4px 2px; font-size: .92rem; font-weight: 600; color: var(--kg-maroon); }
 .kg-content > .kg-vb-press { width: min(760px, 100% - 2 * var(--kg-gutter)); margin-left: auto; margin-right: auto; }
 /* Land and campus: photo grid */
-.kg-campus-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 1.1rem; margin: 1rem 0 2rem; }
+.kg-campus-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 1.1rem; margin-top: 1rem; margin-bottom: 2rem; }
