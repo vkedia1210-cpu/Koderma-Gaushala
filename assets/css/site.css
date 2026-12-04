@@ -596,4 +596,12 @@ body.kg-home:not(.kg-scrolled) .kg-brand-name, body.kg-home:not(.kg-scrolled) .k
 .kg-topbar a.kg-join-wa { background: var(--kg-saffron); color: #2b1600; font-weight: 700; padding: 4px 12px; border-radius: 999px; min-height: 32px; text-decoration: none; }
 .kg-topbar a.kg-join-wa:hover { background: #fff; color: var(--kg-maroon-dark); text-decoration: none; }
 @media (max-width: 600px) { .kg-topbar-links { gap: 10px; } .kg-topbar-links > a[href^="tel:"] span, .kg-topbar-links > a[href="https://wa.me/917991184633"] span { display: none; } .kg-topbar a.kg-join-wa { padding: 4px 10px; font-size: .85rem; } }
-.kg-care-media .kg-video video { aspect-ratio: 4 / 3; }
+
+/* Cow Care pages: even media grid */
+.kg-content > .kg-care-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 1.2rem; margin-bottom: 2rem; }
+.kg-care-grid > figure { margin: 0; display: flex; flex-direction: column; background: var(--kg-white); border: 1px solid var(--kg-line); border-radius: var(--kg-radius); overflow: hidden; }
+.kg-care-grid .kg-photo a { display: block; aspect-ratio: 4 / 3; overflow: hidden; }
+.kg-care-grid .kg-photo img, .kg-care-grid .kg-video video { display: block; width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #1a0a0d; }
+.kg-care-grid figcaption { flex: 1; padding: 10px 14px 12px; font-size: .92rem; font-weight: 600; color: var(--kg-maroon); line-height: 1.4; }
+@media (max-width: 900px) { .kg-content > .kg-care-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .kg-content > .kg-care-grid { grid-template-columns: 1fr; } }
