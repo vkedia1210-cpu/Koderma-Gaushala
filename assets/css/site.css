@@ -595,7 +595,7 @@ body.kg-home:not(.kg-scrolled) .kg-brand-name, body.kg-home:not(.kg-scrolled) .k
 /* Home: Join WhatsApp group button in the top bar */
 .kg-topbar a.kg-join-wa { background: var(--kg-saffron); color: #2b1600; font-weight: 700; padding: 4px 12px; border-radius: 999px; min-height: 32px; text-decoration: none; }
 .kg-topbar a.kg-join-wa:hover { background: #fff; color: var(--kg-maroon-dark); text-decoration: none; }
-@media (max-width: 600px) { .kg-topbar-links { gap: 10px; } .kg-topbar-links > a[href^="tel:"] span, .kg-topbar-links > a[href="https://wa.me/917991184633"] span { display: none; } .kg-topbar a.kg-join-wa { padding: 4px 10px; font-size: .85rem; } }
+@media (max-width: 600px) { .kg-topbar-links { gap: 10px; } .kg-topbar-links > a[href^="tel:"] span, .kg-topbar-links > a[href="https://wa.me/919931595000"] span { display: none; } .kg-topbar a.kg-join-wa { padding: 4px 10px; font-size: .85rem; } }
 
 /* Cow Care pages: even media grid */
 .kg-content > .kg-care-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 1.2rem; margin-bottom: 2rem; }
