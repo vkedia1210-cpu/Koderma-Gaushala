@@ -589,3 +589,4 @@ body.kg-home:not(.kg-scrolled) .kg-brand-name, body.kg-home:not(.kg-scrolled) .k
 .kg-vb-press { max-width: 760px; margin-top: 1.6em; margin-bottom: 1.6em; background: var(--kg-white); border: 1px solid var(--kg-line); border-radius: var(--kg-radius); padding: 10px; box-shadow: var(--kg-shadow); }
 .kg-vb-press img { width: 100%; height: auto; display: block; border-radius: 8px; }
 .kg-vb-press figcaption { padding: 10px 4px 2px; font-size: .92rem; font-weight: 600; color: var(--kg-maroon); }
+.kg-content > .kg-vb-press { width: min(760px, 100% - 2 * var(--kg-gutter)); margin-left: auto; margin-right: auto; }
