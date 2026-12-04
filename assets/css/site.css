@@ -605,3 +605,8 @@ body.kg-home:not(.kg-scrolled) .kg-brand-name, body.kg-home:not(.kg-scrolled) .k
 .kg-care-grid figcaption { flex: 1; padding: 10px 14px 12px; font-size: .92rem; font-weight: 600; color: var(--kg-maroon); line-height: 1.4; }
 @media (max-width: 900px) { .kg-content > .kg-care-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .kg-content > .kg-care-grid { grid-template-columns: 1fr; } }
+
+/* video on a seva page */
+.kg-seva-video{margin:0;background:var(--kg-white);border:1px solid var(--kg-line);border-radius:var(--kg-radius);overflow:hidden}
+.kg-seva-video video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#1a0a0d}
+.kg-seva-video figcaption{padding:10px 14px 12px;font-size:.92rem;font-weight:600;color:var(--kg-maroon);line-height:1.4}
