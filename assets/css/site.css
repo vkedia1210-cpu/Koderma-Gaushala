@@ -560,3 +560,20 @@ body.kg-home:not(.kg-scrolled) .kg-brand-name, body.kg-home:not(.kg-scrolled) .k
 /* Home seva cards: belief summary */
 .kg-belief { margin: .2em 0 1em; padding: .55em .8em; background: #fbf3e4; border-left: 3px solid var(--kg-saffron); border-radius: 0 8px 8px 0; font-size: .9rem; line-height: 1.45; }
 .kg-belief-label { display: block; font-size: .72rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--kg-maroon); margin-bottom: .15em; }
+
+/* Home: about section with side videos */
+.kg-about-3 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(16px, 2.5vw, 32px); align-items: center; }
+.kg-about-text > p, .kg-about-text > h2 { max-width: none; }
+.kg-about-video { margin: 0; border-radius: var(--kg-radius); overflow: hidden; background: var(--kg-white); border: 1px solid var(--kg-line); box-shadow: 0 8px 24px rgba(58, 12, 20, .10); }
+.kg-about-video video { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: #1a0a0d; }
+.kg-about-video figcaption { padding: 8px 12px; font-size: .85rem; font-weight: 600; color: var(--kg-maroon); text-align: center; }
+@media (max-width: 900px) {
+	.kg-about-3 { grid-template-columns: 1fr 1fr; }
+	.kg-about-text { grid-column: 1 / -1; grid-row: 1; }
+	.kg-about-video video { aspect-ratio: 16 / 10; }
+}
+.kg-mela-video { margin: 0 0 1.2em; }
+.kg-mela-video video { display: block; width: 100%; max-height: 420px; aspect-ratio: auto; background: #1a0a0d; object-fit: contain; }
+/* Tuladan page photos */
+.kg-td-strip { display: flex; gap: 1rem; overflow-x: auto; padding-bottom: 12px; margin: 1rem 0 1.6rem; scroll-snap-type: x mandatory; scrollbar-color: var(--kg-saffron) #f1e4cf; }
+.kg-td-strip .kg-photo { flex: 0 0 clamp(260px, 32vw, 400px); scroll-snap-align: start; }
