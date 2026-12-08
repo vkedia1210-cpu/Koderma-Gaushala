@@ -611,3 +611,8 @@ body.kg-home:not(.kg-scrolled) .kg-brand-name, body.kg-home:not(.kg-scrolled) .k
 .kg-seva-video video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#1a0a0d}
 .kg-seva-video figcaption{padding:10px 14px 12px;font-size:.92rem;font-weight:600;color:var(--kg-maroon);line-height:1.4}
 .wp-block-column > .wp-block-image { margin-inline: 0; }
+
+/* photos with text (banners, plaques): show whole image */
+.kg-photo--contain a { background: #f6ecdc; }
+.kg-photo--contain img { object-fit: contain; }
+.kg-photo--contain a:hover img, .kg-photo--contain a:focus-visible img { transform: none; }
