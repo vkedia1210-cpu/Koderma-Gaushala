@@ -616,3 +616,5 @@ body.kg-home:not(.kg-scrolled) .kg-brand-name, body.kg-home:not(.kg-scrolled) .k
 .kg-photo--contain a { background: #f6ecdc; }
 .kg-photo--contain img { object-fit: contain; }
 .kg-photo--contain a:hover img, .kg-photo--contain a:focus-visible img { transform: none; }
+.kg-give-why { max-width: 75ch; margin: -.2em 0 1.4em; font-size: 1.05rem; }
+.kg-give-why strong { color: var(--kg-maroon); }
