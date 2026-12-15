@@ -102,7 +102,7 @@ document.querySelectorAll('.kg-hero-video').forEach(function (v) { v.addEventLis
   if (!bg) { return; }
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { bg.removeAttribute('autoplay'); return; }
   var need = Math.max(window.innerWidth, window.innerHeight * 1.5) * Math.min(window.devicePixelRatio || 1, 2);
-  var size = need <= 1300 ? 1280 : need <= 1950 ? 1920 : need <= 2600 ? 2560 : 3840;
+  var size = need <= 1300 ? 1280 : 1920;
   bg.src = '/assets/video/hero-banner-' + size + '.mp4';
   var p = bg.play(); if (p && p.catch) { p.catch(function () {}); }
 })();
